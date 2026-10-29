@@ -9,6 +9,7 @@
     - [Wallet](wallet.md)
     - [Settings](settings.md)
     - [Login Sessions](login-sessions.md)
+    - [Delete Account](delete-account.md)
 - Features
     - [Dashboard](dashboard.md)
     - [Workout Plans](workout-plans.md)

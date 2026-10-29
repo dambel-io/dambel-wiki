@@ -9,6 +9,7 @@
     - [کیف پول](wallet.md)
     - [تنظیمات](settings.md)
     - [نشست‌های ورود](login-sessions.md)
+    - [حذف حساب کاربری](delete-account.md)
 - ویژگی‌ها
     - [داشبورد](dashboard.md)
     - [برنامه‌های تمرینی](workout-plans.md)

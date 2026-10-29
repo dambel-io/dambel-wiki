@@ -8,12 +8,12 @@ Chat with your trainer, gym, or training partners right in the app.
 
 ## Starting a conversation
 
-Chat is the **speech-bubble icon in the top bar**, not one of the four tabs — it is there on every tab, with a badge when you have unread messages. Tap it for the list of your conversations.
+Chat is the **speech-bubble icon in the top bar**, not one of the four tabs: it is there on every tab, with a badge when you have unread messages. Tap it for the list of your conversations.
 
 There are two ways to start one:
 
-- **From the list** — tap **+**, then search for people by name or username and pick them. Choosing one person starts a direct conversation; choosing several starts a group.
-- **From the person** — **Message** on a trainer's profile, on a trainee, or beside a service you bought. If you already have a conversation with them it opens that one rather than starting a second.
+- **From the list**: tap **+**, then search for people by name or username and pick them. Choosing one person starts a direct conversation; choosing several starts a group.
+- **From the person**: **Message** on a trainer's profile, on a trainee, or beside a service you bought. If you already have a conversation with them it opens that one rather than starting a second.
 
 To leave a conversation behind for good, delete it from the list.
 
@@ -24,7 +24,7 @@ To leave a conversation behind for good, delete it from the list.
 One-on-one conversations work just like any messaging app:
 - Type and send messages in real time
 - Edit or delete your own messages (long-press a message)
-- Messages are paginated — scroll up to load older history
+- Messages are paginated: scroll up to load older history
 - Timestamps show Today, Yesterday, or the full date
 
 ![A conversation](images/chat-conversation-screen.png)
@@ -33,7 +33,7 @@ One-on-one conversations work just like any messaging app:
 
 ## Group chats
 
-Group chats let multiple people talk in the same thread — useful for training groups or gym communities.
+Group chats let multiple people talk in the same thread: useful for training groups or gym communities.
 
 - The group is named after the people in it, so there is no name to invent
 - Who is in the conversation can be changed afterwards, if your account is allowed to
@@ -49,7 +49,7 @@ The chat icon carries a badge with the count of unread messages. It clears as yo
 
 ## Real-time delivery
 
-Messages arrive as they are sent — nothing to refresh.
+Messages arrive as they are sent: nothing to refresh.
 
 ## The list and the conversation
 

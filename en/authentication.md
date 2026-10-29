@@ -45,7 +45,7 @@ Enter your **phone number** and **password**, then tap **Login**. That's it.
 
 ![Password reset screen](images/forgot-password-reset-screen.png)
 
-Your password is updated immediately — log in with the new one right away.
+Your password is updated immediately: log in with the new one right away.
 
 ---
 

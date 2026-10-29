@@ -1,13 +1,13 @@
 # Privacy Policy
 
-This page says what Dambel holds about you, who else touches it, and how long it stays. It describes what the app actually does today — where something is not yet built, it says so rather than promising it.
+This page says what Dambel holds about you, who else touches it, and how long it stays. It describes what the app actually does today, where something is not yet built, it says so rather than promising it.
 
 ---
 
 ## What we collect
 
 - **What you tell us when you sign up.** Your name, phone number, email and the profile details you fill in.
-- **What you log.** Workouts, meals, water, sleep, weight and wake-ups — everything in [Tracker](tracker.md) — and the workout and diet plans you write or are given.
+- **What you log.** Workouts, meals, water, sleep, weight, wake-ups, body measurements and progress photos, everything in [Tracker](tracker.md), and the workout and diet plans you write or are given. A meal photo you send for a nutrition estimate is used for that estimate and not stored.
 - **What you upload.** Your profile photo, gym photos, and trainer or gym licence documents.
 - **Messages.** What you send in [Chat](chat.md), and what you send to the [AI assistant](ai-assistant.md).
 - **Your location, only while you use the map.** The gym map asks for location when you open it. Refuse it and the map still works; you just search by area instead.
@@ -23,11 +23,11 @@ Dambel never asks for your bank card details. Payments happen on the gateway's o
 
 ## Usage analytics
 
-To know which parts of Dambel are actually used, the app records what you do in it — not what you write in it.
+To know which parts of Dambel are actually used, the app records what you do in it, not what you write in it.
 
 What is recorded: which screen you opened, which button you tapped, and whether an action finished or failed. So: that you logged a weight, that a Premium purchase completed and which way you paid for it, that a deposit was started, that you subscribed to a gym. Each of these is tied to your account id, so we can tell one person's week from another's without knowing who either of them is.
 
-What is not recorded, deliberately: the numbers you log about yourself. A weight entry records that you weighed yourself, never the kilograms; the same goes for what you eat, drink and how you sleep. A deposit does record how much it was for, because that is what tells us whether the payment step works — but never your bank account number, and never your card details, which the app never sees at all. Message text from [Chat](chat.md) and anything you send the [AI assistant](ai-assistant.md) are never part of this, and neither are your name, phone number or email address.
+What is not recorded, deliberately: the numbers you log about yourself. A weight entry records that you weighed yourself, never the kilograms; the same goes for what you eat, drink and how you sleep. A deposit does record how much it was for, because that is what tells us whether the payment step works, but never your bank account number, and never your card details, which the app never sees at all. Message text from [Chat](chat.md) and anything you send the [AI assistant](ai-assistant.md) are never part of this, and neither are your name, phone number or email address.
 
 Some sessions are also recorded as a replay of the screen, so we can see where a screen is confusing rather than guessing. These recordings are masked: text and images are hidden by default, and [Chat](chat.md), everything in [Tracker](tracker.md), the [Wallet](wallet.md), your saved bank account, licence uploads and every sign-in form are covered on top of that, so what plays back in those places is a blank shape rather than your content. The recording captures where you tapped and how the layout moved, not what you read or wrote.
 
@@ -58,7 +58,7 @@ Messages travel over an encrypted connection and are stored on Dambel's servers,
 
 ## Your tracker, and what the assistant can reach
 
-Nobody sees your tracker unless you share it. You create the share, you choose who and between which dates, and deleting it removes their access immediately — [Tracker](tracker.md) covers the mechanics.
+Nobody sees your tracker unless you share it. You create the share, you choose who and between which dates, and deleting it removes their access immediately: [Tracker](tracker.md) covers the mechanics.
 
 The assistant is bound by exactly the same rule. It acts as you, so it can read your own tracker and any tracker that has been shared with you, and it cannot reach one that has not. There is no path by which asking the assistant gets at data you could not open yourself.
 
@@ -66,7 +66,7 @@ The assistant is bound by exactly the same rule. It acts as you, so it can read 
 
 Your data is kept for as long as your account exists.
 
-Dambel does not currently offer a way to delete an account — there is no control in the app and no process behind one. This is a gap rather than a policy, and when it is built this page will say how it works. In the meantime you can see and correct most of what we hold yourself, from [Profile](profile.md) and [Settings](settings.md), and you can write to support@dambel.io with a question about your data.
+You can delete your account yourself, from **Settings** → **Delete account**. Your account is hidden from other people straight away and signed out everywhere; for 14 days you can sign in and cancel, and after that your personal data is erased. Payments, gym memberships, ratings, chat messages and reports stay, because other people's records depend on them, but they are no longer linked to your name. [Delete account](delete-account.md) lists exactly what goes and what stays. You can also see and correct most of what we hold yourself, from [Profile](profile.md) and [Settings](settings.md), and you can write to support@dambel.io with a question about your data.
 
 ## Security
 
@@ -76,7 +76,7 @@ Dambel talks to its servers over HTTPS only; the app refuses plain-text connecti
 
 This page can change. When it does, the updated version replaces it and the change is announced in the app. You can also read it inside the app, from the link on the registration screen.
 
-Questions go to **support@dambel.io** — see [Contact Us](contact.md).
+Questions go to **support@dambel.io**: see [Contact Us](contact.md).
 
 ---
 

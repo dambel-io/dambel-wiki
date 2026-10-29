@@ -8,7 +8,7 @@ Looking for a trainer? Search, browse their profiles, and buy a service right he
 
 ## Finding a trainer
 
-Go to **Training → Trainers**. It is the first tab of the Training area; which other tabs you see — Diet plans, Workout plans, Trainees — depends on what your account is for.
+Go to **Training → Trainers**. Which other tabs you see (Workout plans, Diet plans, Trainees) depends on what your account is for.
 
 You can:
 - **Search by name** or keyword
@@ -26,7 +26,7 @@ A trainer's profile shows:
   approved their trainer licence
 - Their trainer rating, averaged across every service of theirs that has been
   rated
-- The services they publish, with what each costs — tap one to open it
+- The services they publish, with what each costs: tap one to open it
 
 From there you can message the trainer, or open their full account profile.
 
@@ -38,7 +38,7 @@ From there you can message the trainer, or open their full account profile.
 
 On a trainer's profile, tap a service to see its full details. When you're ready:
 1. Tap **Purchase service**
-2. Confirm — the app names the service and what it costs
+2. Confirm: the app names the service and what it costs
 3. The purchase comes out of your Dambel wallet
 
 Once it's yours, the button is replaced by **Purchased** and a link to the record it created, so you can't buy the same service twice. A trainer looking at their own service sees **Edit service** instead.
@@ -49,13 +49,13 @@ Once it's yours, the button is replaced by **Purchased** and a link to the recor
 
 ![Purchased services](images/purchased-services-screen.png)
 
-**Purchased services**, at the top of the **Trainers** tab, lists everything you've bought — it is not a tab of its own. Tap a row to open its record, or **Message the trainer** to start a conversation without leaving the list.
+**Purchased services**, at the top of the **Trainers** tab, lists everything you've bought: it is not a tab of its own. Tap a row to open its record, or **Message the trainer** to start a conversation without leaving the list.
 
 Rating a service is for the people who bought it: the form appears once the purchase is yours, and says whether you're adding a rating or changing the one you already left.
 
 ---
 
-## For trainers — offering services
+## For trainers: offering services
 
 If you're a trainer, you can create and manage the services you offer.
 
@@ -71,7 +71,7 @@ If you're a trainer, you can create and manage the services you offer.
 
 Tap **+** and fill in:
 - Service name and description
-- **Price**, and a **discount** as a percentage — the form shows what the buyer will actually pay, underneath the two fields
+- **Price**, and a **discount** as a percentage: the form shows what the buyer will actually pay, underneath the two fields
 - Category (Workout Plans / Diet Plans)
 - Sports fields
 
@@ -81,7 +81,7 @@ There is no duration to set: a service is a piece of work, not a subscription wi
 
 ### Getting seen, and how it's doing
 
-An existing service's form carries two more sections: **Boost**, which puts it at the top of the results for a set number of days and is paid from your wallet ([Premium, Boost and money](monetization.md)), and **Data reports** — how often it turned up in search, how often people opened it, and when ([Analytics](analytics.md)).
+An existing service's form carries two more sections: **Boost**, which puts it at the top of the results for a set number of days and is paid from your wallet ([Premium, Boost and money](monetization.md)), and **Data reports**, how often it turned up in search, how often people opened it, and when ([Analytics](analytics.md)).
 
 ### Managing trainees
 
@@ -89,7 +89,7 @@ An existing service's form carries two more sections: **Boost**, which puts it a
 
 Go to **Training → Trainees** to see all your current clients. Tap any trainee to:
 - See the workout and diet plans you wrote for them, and open any of them
-- Hand the programme over with **Deliver plan** — you pick which plan you are
+- Hand the programme over with **Deliver plan**: you pick which plan you are
   delivering, confirm, and the record changes to **Delivered** in the list
   straight away. Your trainee is notified. If you need to undo it, the same
   card offers **Set back to pending**
@@ -99,7 +99,7 @@ Go to **Training → Trainees** to see all your current clients. Tap any trainee
 Delivering needs a plan to deliver: if you have not written one for this
 trainee yet, the app says so instead of marking anything.
 
-To enrol somebody who paid you outside the app, tap **Add trainee**, search for the athlete, pick one of your services, and add a note if you want to. Dambel's commission for that service is charged to your wallet, because the athlete pays nothing in the app — you are told before you confirm.
+To enrol somebody who paid you outside the app, tap **Add trainee**, search for the trainee, pick one of your services, and add a note if you want to. Dambel's commission for that service (plus VAT on the commission, when it applies) is charged to your wallet, because the trainee pays nothing in the app: you are told before you confirm.
 
 ---
 

@@ -13,14 +13,14 @@ If you run a gym or sell a training service, Dambel keeps count of how often peo
 | **A gym** | Open the gym for editing from **My Gyms**, and scroll to **Data reports** at the foot of the form |
 | **A training service** | Open the service for editing from **My services**, and scroll to **Data reports** |
 
-The section only exists once the gym or service does — there is nothing to count before it is saved.
+The section only exists once the gym or service does: there is nothing to count before it is saved.
 
 ---
 
 ## Who can see it
 
 - **A gym's owner**, always.
-- **A gym admin**, if the owner gave them the reports permission — and while the gym owner's Premium is active. See [Gyms](gyms.md).
+- **A gym admin**, if the owner gave them the reports permission, and while the gym owner's Premium is active. See [Gyms](gyms.md).
 - **The trainer who published a service**, for that service.
 
 Nobody else, and there is no shared or public version of these figures.
@@ -44,7 +44,7 @@ Under the chart, the same numbers are listed as rows, so you can read an exact f
 
 ## Peak hours
 
-Choose a **day of the week**, and the bar chart shows which hours of that day people were searching. It is the closest thing Dambel has to a picture of demand — useful for setting opening hours, staffing a front desk, or deciding when a boost is worth buying.
+Choose a **day of the week**, and the bar chart shows which hours of that day people were searching. It is the closest thing Dambel has to a picture of demand: useful for setting opening hours, staffing a front desk, or deciding when a boost is worth buying.
 
 ---
 

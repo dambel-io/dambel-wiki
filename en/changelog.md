@@ -4,7 +4,35 @@ Every Dambel release, newest first. Update from the prompt the app shows you, or
 
 ---
 
-## 1.1.0 — 19 September 2026
+## 1.2.0: 29 October 2026
+
+### New
+
+- Check in at your gym by scanning its code. Open your subscription in My Subscriptions and tap Scan to check in, then scan again when you leave. Gym owners can show the code on a screen at the door; it changes every minute.
+- Body measurements and progress photos on the Tracker tab. Log a measurement or take a photo, then follow your trends and compare photos side by side on the new Progress screen. You can share both with your trainer.
+- Log a meal from a photo. Dambel estimates the calories and the amounts, and you can change them before you save.
+- Streaks and milestone badges on the Tracker tab, for every day in a row you log.
+- Muscle load: a body figure under your averages shows which muscles you have trained lately, and a workout plan shows which ones it will train.
+- Start a workout plan from a template, then make it your own.
+- Workout plans can group exercises into supersets and use set techniques such as drop sets. When the exercise you want is not in the library, you can add your own and log sets for it.
+- You can delete your account from Settings. If you change your mind, you can cancel while the deletion is pending, and Dambel lists anything that has to be settled first.
+
+### Improved
+
+- Premium, Boost and commission show what you will be charged, VAT included, before you confirm.
+- Icons across the app have a new, lighter look.
+- The Training tab opens on your workout plans.
+- The Gyms map follows dark mode.
+- The camera is back for the things that need it: scanning a gym's code, photographing a meal and progress photos. Dambel asks only when you use one of them.
+
+### Fixed
+
+- The Premium purchase window in the Cafe Bazaar version no longer loads forever.
+- Gym staff can check subscribers in and out by hand from the subscription page again.
+
+---
+
+## 1.1.0: 19 September 2026
 
 ### New
 
