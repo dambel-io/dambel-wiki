@@ -4,6 +4,8 @@ A workout plan is built from sessions (each one maps to a training day or workou
 
 The plan opens in **read mode**: a summary of the plan, a strip of session tabs across the top, and the selected session's exercises below. Editing is always an explicit action, so you can open a plan just to look at it.
 
+Pull down on the plan to reload its sessions and exercises, for example after your trainer changed them. If you are in the middle of an edit, save or cancel it first.
+
 ![Workout plan detail](images/workout-plan-detail-screen.png)
 
 ---

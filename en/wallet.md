@@ -16,6 +16,8 @@ The current balance is displayed at the top of the wallet screen and also on you
 
 **Request deposit** opens the amount box and then your bank's payment page. The smallest deposit Dambel accepts is **10,000 تومان**; the box says so rather than letting a smaller one fail at the gateway.
 
+The Zibal gateway charges a fee, added on top of the amount you enter, so your balance receives exactly that amount. Before the payment page opens, Dambel shows what is added to your balance, the gateway fee and the total to pay at Zibal; tap **Continue to payment** to go on, or **Cancel** to stop there.
+
 A deposit is only credited once the gateway confirms it, which is not instantaneous. Until then the wallet carries a **deposit awaiting confirmation** banner with the amount, a **Check status** button and a way back to the payment page, so a payment you completed but never saw land is visible rather than lost. The banner clears itself once the money arrives.
 
 If a purchase costs more than you have, Dambel says how much is missing and offers to top up rather than simply refusing.

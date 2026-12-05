@@ -21,6 +21,8 @@ Trainers with boosted listings appear at the top of the list. Tap any trainer ca
 
 ## Trainer profiles
 
+![Trainer profile](images/trainer-profile-screen.png)
+
 A trainer's profile shows:
 - Their name and username, with an **Approved licence** badge when Dambel has
   approved their trainer licence
@@ -51,7 +53,7 @@ Once it's yours, the button is replaced by **Purchased** and a link to the recor
 
 **Purchased services**, at the top of the **Trainers** tab, lists everything you've bought: it is not a tab of its own. Tap a row to open its record, or **Message the trainer** to start a conversation without leaving the list.
 
-Rating a service is for the people who bought it: the form appears once the purchase is yours, and says whether you're adding a rating or changing the one you already left.
+Rating and commenting on a service are for the people who bought it: the rating form and the comment box appear once the purchase is yours, and the trainer can always answer comments on their own service. The rating form says whether you're adding a rating or changing the one you already left.
 
 ---
 

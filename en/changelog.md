@@ -4,6 +4,36 @@ Every Dambel release, newest first. Update from the prompt the app shows you, or
 
 ---
 
+## 1.2.1: 5 December 2026
+
+### New
+
+- Open a gym's location on a full-screen map you can move and zoom, or straight in Google Maps, from the gym page.
+- Delete your own comments and replies on a gym page or a training service page.
+- A gym's plans show the membership you already hold there, how long it runs and how many sessions are left, so you do not buy the same plan twice.
+- Before you add funds, Dambel shows the Zibal gateway fee and the total you will pay, and your balance gets exactly the amount you entered.
+- Gym owners can search the equipment list when they add equipment to their gym.
+
+### Improved
+
+- Pull down to refresh on workout plans, diet plans and the gym search results.
+- Buttons are slimmer, with softly rounded corners.
+- In chat, older messages show their full date and time, and a counter tells you how much room is left as a message gets close to the length limit.
+- In workout details, the exercises you have finished move to their own list, below the ones still to do.
+- If your connection drops while the Tracker tab refreshes, your day stays on screen with a button to try again.
+- The Premium card now lists what Premium really gives you: more from the AI assistant, running more than one gym, and adding gym admins.
+- Your username can include a dot.
+
+### Fixed
+
+- Messaging someone from their profile opens the chat you already have with them, instead of starting a second one.
+- If you sign in with another account on the same phone, the AI assistant no longer shows the previous account's conversations.
+- Tracker history no longer says an entry was saved when it was not.
+- The sleep timer shows the right time after Dambel has been in the background.
+- In the Cafe Bazaar version, a Premium purchase that cannot be confirmed right away is no longer lost: Dambel keeps trying, and if it cannot confirm it, tells you how to reach support.
+
+---
+
 ## 1.2.0: 29 October 2026
 
 ### New

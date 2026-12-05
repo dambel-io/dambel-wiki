@@ -66,6 +66,8 @@ Each chat is saved as a named thread. Threads are auto-titled based on what you 
 - Delete a thread you no longer need
 - Start a fresh thread anytime
 
+Each time you open Dambel, the assistant starts on a new chat, so a past conversation is never on screen the moment someone opens it. While the app stays open, closing and reopening the assistant brings you back to the chat you were in.
+
 ---
 
 ## Using Dambel from other AI apps

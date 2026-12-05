@@ -12,16 +12,13 @@ Everything below is in **تومان**.
 
 ### What it is
 
-Premium is a subscription on your own account. The card in your [Wallet](wallet.md) and on the [Dashboard](dashboard.md) names what it gives you:
+Premium is a subscription on your own account. The card in your [Wallet](wallet.md) names what it gives you:
 
-- Unlimited workout plans
-- Personalised diet plans
-- Advanced analytics
-
-Two more things depend on it that the card doesn't list:
-
+- **A bigger AI allowance.** A larger daily allowance with the [AI assistant](ai-assistant.md), answered by a stronger model. It is larger, not unlimited: when you reach it, the assistant says so.
+- **More than one gym.** Without Premium you can run one gym.
 - **Gym admins.** Appointing people to help run your gym needs Premium, and keeps needing it: see [Gyms](gyms.md).
-- **The assistant's limit.** When you hit the cap on how much you can ask the [AI assistant](ai-assistant.md) for, the message says Premium raises it.
+
+Without Premium, the [Dashboard](dashboard.md) shows a short card that points you to it.
 
 ### Buying it
 

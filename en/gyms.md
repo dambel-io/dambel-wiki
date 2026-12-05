@@ -50,10 +50,10 @@ A map that fails to load says so and offers to try again, and the search, the ch
 A gym's detail page shows:
 - Name, address and photos
 - **Opening hours**, as a week's table, saying whether the gym is open *right now* and when it next opens
-- **Where it is**: with **Get directions**, which hands the address to your maps app, and **Copy address**
+- **Where it is**: with **Get directions**, which hands the address to your maps app, **Open in Google Maps**, which shows the gym's pin there, and **Copy address**. The map on the page stays still so the page scrolls; tap the expand button in its corner to open a full-screen map you can zoom and move around
 - Sports fields, equipment, and anything the buffet sells
 - Current subscription plans and pricing
-- The members' star rating, and their comments
+- The members' star rating, and their comments. You can delete a comment or reply of your own with the bin beside it
 
 ### Will my plan work here?
 
@@ -70,6 +70,8 @@ From a gym's page you can check one of your workout plans against the gym's equi
 ## Subscribing to a gym
 
 On the gym detail page, select a subscription plan and complete the payment through your Dambel wallet. Your active subscription shows up on the Dashboard, and you can review all of your subscriptions in **My Subscriptions**.
+
+While you hold an active membership at a gym, its page shows it on the plan card, with the date it runs until (and, for a session pack, the sessions you have left), and no plan at that gym is offered for sale until it runs out. An expired membership says when it ended, and you can buy a plan again.
 
 A gym page opens for anyone, signed in or not: you can send someone a link to a gym and they'll see it. Subscribing is what needs an account, and the plan card says so rather than failing.
 

@@ -4,6 +4,8 @@ A diet plan in Dambel lets you structure your daily nutrition (meals, macros, su
 
 The plan opens in **read mode**, led by a daily nutrition summary, followed by your meals as scannable cards. Editing is always an explicit action.
 
+Pull down on the plan to reload its meals and supplements, for example after your trainer changed them. If you are in the middle of an edit, save or cancel it first.
+
 ![Diet plan detail](images/diet-plan-detail-screen.png)
 
 ---

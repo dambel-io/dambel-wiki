@@ -25,7 +25,8 @@ One-on-one conversations work just like any messaging app:
 - Type and send messages in real time
 - Edit or delete your own messages (long-press a message)
 - Messages are paginated: scroll up to load older history
-- Timestamps show Today, Yesterday, or the full date
+- A message holds up to 255 characters; near the limit, a counter shows how many are left
+- Timestamps show the time today, Yesterday or the weekday with the time this week, and the date with the time before that
 
 ![A conversation](images/chat-conversation-screen.png)
 
